@@ -14,7 +14,8 @@ TypeScript, JavaScript, Node.js, NestJS, Express, MongoDB / Mongoose, SQL, React
 
 ### Open to
 
-Backend internships and working positions in Aachen / NRW.
+Backend internships and working student positions in Aachen / NRW.
 
 Languages: Ukrainian, Russian, German, English
-Contact: [daniil.tkach231205@gmail.com]
+
+Contact: daniil.tkach231205@gmail.com
